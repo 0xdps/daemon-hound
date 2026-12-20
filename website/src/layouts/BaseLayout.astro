@@ -29,7 +29,7 @@ const { title, description, activeNav } = Astro.props;
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <ClientRouter />
   {import.meta.env.PROD && (
-    <script defer src="https://assets.0xlabs.space/anately.js" data-website-id="0d650c46-ae93-4c72-b9bf-35a039bd9eed" data-host-url="https://analytics.0xlabs.space"></script>
+    <script defer src="https://event.anately.app/s.js" data-project="daemon-hound" data-persistence="cookieless"></script>
   )}
 </head>
 <body>
