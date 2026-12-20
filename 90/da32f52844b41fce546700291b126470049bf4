@@ -1,0 +1,19 @@
+website/src/layouts/BaseLayout.astro
+  s_cdd6146614a410::t_c9155c0f2d5291 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "90da32f52844b41fce546700291b126470049bf4",
+  "prompts": {},
+  "sessions": {
+    "s_cdd6146614a410": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1349fa63-a28f-417e-94a1-9259d903d8f9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Devendra Pratap <dps.manit@gmail.com>"
+    }
+  }
+}
