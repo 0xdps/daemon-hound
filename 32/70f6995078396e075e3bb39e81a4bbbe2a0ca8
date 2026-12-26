@@ -1,0 +1,21 @@
+.github/workflows/release.yml
+  s_5183fe015b864a::t_0915e6600f69c8 136-137,145,149-150,156-159,182-188,192-193
+.goreleaser.yaml
+  s_5183fe015b864a::t_8e811abab24e73 112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3270f6995078396e075e3bb39e81a4bbbe2a0ca8",
+  "prompts": {},
+  "sessions": {
+    "s_5183fe015b864a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8c0bbf29-8d34-48de-8d1f-e9d14bab5725",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Devendra Pratap <dps.manit@gmail.com>"
+    }
+  }
+}
